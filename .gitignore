@@ -1,0 +1,13 @@
+# Python bytecode / test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Editable-install scaffolding
+*.egg-info/
+build/
+dist/
+
+# Local environment (never shipped; the tool needs no configuration)
+.env
+.venv/
