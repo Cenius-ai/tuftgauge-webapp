@@ -23,7 +23,7 @@ _Local clone? See [Quick start](#quick-start) below. cenius.ai is the zero-setup
 
 ## Architecture
 
-Everything runs out of the box: a Full-stack app codebase (22 files). `./install.sh` gets you from a fresh clone to a running instance with sample data in a single step. Top-level layout: `tests/`. Step-by-step setup guide: [`INSTALL.md`](INSTALL.md).
+Everything runs out of the box: a Full-stack app codebase (12 files). `./install.sh` gets you from a fresh clone to a running instance with sample data in a single step. Top-level layout: `tests/`. Step-by-step setup guide: [`INSTALL.md`](INSTALL.md).
 
 ## Features
 
